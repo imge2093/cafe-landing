@@ -62,23 +62,33 @@
     color: var(--text-light);
     padding: 0 20px;
   }
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
   .hero p.eyebrow {
     letter-spacing: 4px;
     font-size: 13px;
     color: #d9b98a;
     margin-bottom: 18px;
+    animation: fadeInUp 0.8s ease both;
   }
   .hero h1 {
     font-size: clamp(36px, 6vw, 64px);
     font-weight: 700;
     letter-spacing: 2px;
     margin-bottom: 20px;
+    animation: fadeInUp 0.8s ease 0.15s both;
   }
   .hero p.desc {
     max-width: 480px;
     font-size: 16px;
     color: #ece5da;
     margin-bottom: 34px;
+    animation: fadeInUp 0.8s ease 0.3s both;
+  }
+  .hero .btn {
+    animation: fadeInUp 0.8s ease 0.45s both;
   }
   .btn {
     display: inline-block;
